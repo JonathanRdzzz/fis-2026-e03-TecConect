@@ -1,7 +1,7 @@
 
 # TecConect
 
-**Proyecto académico – Equipo 03**  
+**Proyecto académico – Equipo 06**  
 Ingeniería en Sistemas Computacionales  
 Fundamentos de Ingeniería de Software  
 Instituto Tecnológico Superior de San Pedro de las Colonias
@@ -133,7 +133,7 @@ Los avances obtenidos durante las unidades anteriores constituyen la base para l
 
 ---
 
-**TecConect | Equipo 03**
+**TecConect | Equipo 06**
 
 Fundamentos de Ingeniería de Software  
 Ingeniería en Sistemas Computacionales  
