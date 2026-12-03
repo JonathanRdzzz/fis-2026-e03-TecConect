@@ -1,0 +1,46 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Modelo de Dominio" id="dom-tecconect">
+    <mxGraphModel dx="960" dy="460" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="360" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="d-est" value="Estudiante" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#E7E6E6;strokeColor=#222222;swimlaneFillColor=#FFFFFF;fontFamily=Arial;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="20" y="60" width="210" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="d-esta" value="matrícula&#xa;nombre&#xa;carrera&#xa;inscrito&#xa;tienePendiente" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=10;spacingRight=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Arial;fontSize=12;fontColor=#222222;" vertex="1" parent="d-est">
+          <mxGeometry y="30" width="210" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="d-pre" value="Préstamo" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#E7E6E6;strokeColor=#222222;swimlaneFillColor=#FFFFFF;fontFamily=Arial;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="335" y="45" width="210" height="175" as="geometry" />
+        </mxCell>
+        <mxCell id="d-prea" value="folio&#xa;fechaHoraInicio&#xa;condicionInicial&#xa;condicionFinal&#xa;fechaHoraFin&#xa;estado" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=10;spacingRight=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Arial;fontSize=12;fontColor=#222222;" vertex="1" parent="d-pre">
+          <mxGeometry y="30" width="210" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="d-equ" value="Equipo" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#E7E6E6;strokeColor=#222222;swimlaneFillColor=#FFFFFF;fontFamily=Arial;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="650" y="70" width="210" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="d-equa" value="código&#xa;nombre&#xa;tipo&#xa;estado" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=10;spacingRight=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Arial;fontSize=12;fontColor=#222222;" vertex="1" parent="d-equ">
+          <mxGeometry y="30" width="210" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="de1" value="solicita" style="endArrow=none;html=1;rounded=0;strokeColor=#222222;fontStyle=2;fontFamily=Arial;fontSize=12;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="d-est" target="d-pre">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="de1a" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontStyle=1;fontFamily=Arial;fontSize=12;" vertex="1" connectable="0" parent="de1">
+          <mxGeometry x="-0.78" y="-12" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="de1b" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontStyle=1;fontFamily=Arial;fontSize=12;" vertex="1" connectable="0" parent="de1">
+          <mxGeometry x="0.72" y="-12" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="de2" value="sobre" style="endArrow=none;html=1;rounded=0;strokeColor=#222222;fontStyle=2;fontFamily=Arial;fontSize=12;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="d-pre" target="d-equ">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="de2a" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontStyle=1;fontFamily=Arial;fontSize=12;" vertex="1" connectable="0" parent="de2">
+          <mxGeometry x="-0.72" y="-12" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="de2b" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontStyle=1;fontFamily=Arial;fontSize=12;" vertex="1" connectable="0" parent="de2">
+          <mxGeometry x="0.78" y="-12" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
