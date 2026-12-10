@@ -134,10 +134,10 @@ La documentación generada permite mantener la trazabilidad entre el problema id
 
 | Integrante | Rol actual – Unidad 5 |
 | --- | --- |
-| Erick Martínez Rocha | Por confirmar |
+| Erick Martínez Rocha | Analisis |
 | Jonathan Alfredo Rodríguez Ramírez | Desarrollo 1 y Desarrollo 2 |
-| Yahir Alejandro Vázquez Maciel | Por confirmar |
-| Juan Antonio Fuantos Monsivais | Por confirmar |
+| Yahir Alejandro Vázquez Maciel | QA |
+| Juan Antonio Fuantos Monsivais | Coordinacion y Documentacion |
 
 ## Organización del equipo
 
